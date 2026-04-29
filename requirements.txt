@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+numpy
+mlflow
+dvc
+pytest
+httpx
+python-dotenv
+joblib
+
